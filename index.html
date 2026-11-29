@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fasting Ratio — Intermittent Fasting Timer for iOS</title>
-  <meta name="description" content="A simple, beautiful intermittent fasting timer. 16:8, 18:6, 20:4, OMAD plans. Streak tracking, history, statistics. No subscription, no ads. One-time $1.99.">
+  <title>Fasting Ratio — Photo calorie estimates and an intermittent fasting timer</title>
+  <meta name="description" content="Estimate calories from a meal photo with DeepSeek, and time an intermittent fast. Estimates only, not medical advice. Pro is an App Store subscription.">
   <link rel="canonical" href="https://fisher0012.github.io/fasttimer-website/">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"MobileApplication","name":"Fasting Ratio","operatingSystem":"iOS","applicationCategory":"HealthApplication","offers":{"@type":"Offer","price":"1.99","priceCurrency":"USD"},"description":"A simple intermittent fasting timer with streak tracking. No subscription.","url":"https://apps.apple.com/app/id6771770188"}
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Fasting Ratio","operatingSystem":"iOS","applicationCategory":"HealthApplication","description":"Photo calorie estimates and an intermittent fasting timer. Estimates are not medical advice. Pro is an auto-renewable App Store subscription.","url":"https://apps.apple.com/app/id6771770188"}
   </script>
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
@@ -29,6 +29,8 @@
     .tag{display:inline-block;background:var(--green-light);color:var(--green-dark);font-size:13px;font-weight:500;padding:4px 12px;border-radius:20px}
     .highlight{background:var(--card);border-radius:14px;padding:22px 26px;margin:36px 0;border:1px solid var(--green)}
     .highlight p{font-size:15px;color:#CCC}
+    .lang{font-size:14px;margin-bottom:28px}
+    .lang a{color:var(--green);text-decoration:none;font-weight:500}
     .links{margin-top:44px;display:flex;gap:24px}
     .links a{font-size:14px;color:var(--green);text-decoration:none;font-weight:500}
     .links a:hover{text-decoration:underline}
@@ -37,12 +39,14 @@
 </head>
 <body>
   <div class="container">
-    <p class="hero-label">Intermittent Fasting Timer</p>
+    <p class="hero-label">Photo calories and fasting</p>
     <h1>Fasting Ratio</h1>
-    <p class="tagline">Why pay $70/year for a countdown timer? Start fasting for $1.99. Once.</p>
-    <a class="badge" href="https://apps.apple.com/app/id6771770188">Download on the App Store<span class="price">$1.99</span></a>
+    <p class="tagline">Estimate a meal from a photo, then keep the fast on the same phone.</p>
+    <p class="lang"><a href="#ja">日本語</a></p>
+    <a class="badge" href="https://apps.apple.com/app/id6771770188">View on the App Store</a>
     <h2>Features</h2>
     <ul class="features">
+      <li><strong>Photo calorie estimate</strong><span>A meal photo is sent to our server and then to DeepSeek to estimate calories and nutrients. You can correct the grams before saving. The numbers are estimates, not medical advice.</span></li>
       <li><strong>5 Popular Fasting Plans</strong><span>14:10 (Beginner), 16:8 (Popular), 18:6 (Moderate), 20:4 (Warrior), 23:1 (OMAD). Pick your plan and start.</span></li>
       <li><strong>Beautiful Countdown Ring</strong><span>Watch your progress in real-time with an elegant circular timer. See exactly how much time remains.</span></li>
       <li><strong>Streak Tracking</strong><span>Build consistency with streak counting. See your current streak, this week's completions, and total fasts at a glance.</span></li>
@@ -59,9 +63,18 @@
       <span class="tag">23:1 OMAD</span>
     </div>
     <div class="highlight">
-      <p><strong>No subscription. No ads. No account. No data collection.</strong><br>Your fasting data stays on your device. One-time purchase, yours forever.</p>
+      <p><strong>Photo calorie estimates in version 2.0 leave the iPhone.</strong> They need a network connection and are processed by DeepSeek. We do not have a separate written agreement with DeepSeek. After secure encryption and de-identification, DeepSeek may use those API inputs and outputs to develop, train, evaluate, and improve models, algorithms, security systems, and related technology. Saved fasts and meals stay on your iPhone. There is no account. Pro is an auto-renewable subscription sold by Apple. One photo estimate is available before a subscription is required. The price is shown in the app.</p>
     </div>
-    <div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></div>
+    <div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
+
+    <div id="ja" lang="ja">
+      <h2>日本語</h2>
+      <p class="tagline">写真から食事を見積もり、同じ iPhone で断食を続けます。</p>
+      <div class="highlight">
+        <p><strong>バージョン 2.0 の写真によるカロリー見積もりは、写真を iPhone の外へ送ります。</strong>ネットワーク接続が必要で、DeepSeek が処理します。当社と DeepSeek との間に別途の書面による合意はありません。安全な暗号化技術による処理と非識別化のうえで、DeepSeek はそれらの API の入力と出力を、モデル、アルゴリズム、セキュリティシステムおよび関連技術の開発、訓練、評価、改善に利用する場合があります。保存した断食と食事は iPhone 上に残ります。アカウントはありません。Pro は Apple が販売する自動更新サブスクリプションです。サブスクリプションが必要になる前に、写真見積もりを 1 回使えます。価格はアプリに表示されます。</p>
+      </div>
+      <div class="links"><a href="support.html#ja">サポート</a><a href="privacy.html#ja">プライバシーポリシー</a><a href="terms.html#ja">利用条件</a></div>
+    </div>
     <footer>Fasting Ratio &copy; 2026 Donnie Shang</footer>
   </div>
 </body>
