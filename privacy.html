@@ -49,7 +49,7 @@
       <li>Weight entries you log.</li>
       <li>Settings on this phone, including whether you agreed to photo estimation, whether Health sharing is on, and how many free photo estimates this phone has used.</li>
     </ul>
-    <p>A saved meal does not include the photo. Deleting the app deletes this on-device data. You can also clear the local plan, meals, fasts, and weight from the app.</p>
+    <p>A saved meal does not include the photo. Deleting the app deletes this on-device data. Settings → Delete data on this iPhone clears the local plan, meals, fasts, and weight. The random device identifier in section 4 is stored separately in the Keychain and is not part of that deletion.</p>
 
     <h2>3. Meal photos and DeepSeek</h2>
     <p>Photo estimation needs a network connection. The app asks you to agree before it sends a photo.</p>
@@ -64,7 +64,7 @@
     <h2>4. Identifiers our server stores</h2>
     <p>Each estimate request includes a random identifier created on this iPhone and stored in the Keychain. It is not your name, and it is not used to follow you across other companies’ apps.</p>
     <p>One photo estimate is available before a subscription is required. For an estimate request without an active subscription, our server stores the random identifier so the free estimate cannot be repeated, and it stores a daily count for the IP address of the request (up to 8 unpaid estimate requests a day from that address). After you subscribe, the server counts estimates with Apple’s original transaction identifier, up to 30 a day. We use these counters to apply those limits. We do not sell them.</p>
-    <p>Deleting the app removes the identifier from the phone. The flag and counters already stored on the server can remain. There is no account, so there is no server profile to delete. You can email <a href="mailto:shangshouxin@gmail.com">shangshouxin@gmail.com</a> and include the request you want us to make about a counter.</p>
+    <p>The identifier is stored in the iOS Keychain. Deleting the app removes the logs in section 2. It does not guarantee that this Keychain item is removed, and iOS can keep a Keychain item after the app is deleted. If the item is still there when the app is installed again, the same identifier is sent. Settings → Delete data on this iPhone removes the plan, meals, fasts, and weight. It does not remove this Keychain item. The flag and counters already stored on the server can remain either way. There is no account, so there is no server profile to delete. You can email <a href="mailto:shangshouxin@gmail.com">shangshouxin@gmail.com</a> and include the request you want us to make about a counter.</p>
 
     <h2>5. Purchases</h2>
     <p>Fasting Ratio Pro is an auto-renewable subscription sold by Apple through StoreKit and the App Store. To confirm Pro, the app can send Apple’s signed transaction to our server with the photo request. We use it to allow the estimate and to apply the daily limit. We do not sell purchase information. Apple’s handling of the subscription is described in the <a href="terms.html">Terms</a>.</p>
@@ -102,7 +102,7 @@
         <li>記録した体重。</li>
         <li>この端末の設定。写真見積もりへの同意、ヘルスケア連携の有無、この端末で使った無料の写真見積もりの回数を含みます。</li>
       </ul>
-      <p>保存した食事に写真は含まれません。アプリを削除すると、端末内のこれらのデータは削除されます。アプリ内から、ローカルのプラン、食事、断食、体重を消すこともできます。</p>
+      <p>保存した食事に写真は含まれません。アプリを削除すると、端末内のこれらのデータは削除されます。設定の「この iPhone のデータを削除」は、ローカルのプラン、食事、断食、体重を消します。第 4 節のランダムな端末識別子はキーチェーンに別に保存され、この削除の対象ではありません。</p>
 
       <h2>3. 食事の写真と DeepSeek</h2>
       <p>写真見積もりにはネットワーク接続が必要です。写真を送る前に、アプリは同意を求めます。</p>
@@ -117,7 +117,7 @@
       <h2>4. 当社サーバーが保存する識別子</h2>
       <p>見積もりのリクエストには、この iPhone 上で作られキーチェーンに保存されるランダムな識別子が含まれます。氏名ではなく、他社のアプリを横断して追跡するためには使いません。</p>
       <p>サブスクリプションが必要になる前に、写真見積もりを 1 回使えます。有効なサブスクリプションがない見積もりリクエストについて、当社サーバーは無料見積もりを繰り返せないようランダム識別子を保存し、リクエストの IP アドレスについて 1 日の回数（そのアドレスから、未課金の見積もりリクエストを 1 日 8 回まで）を保存します。サブスクリプションの後は、Apple のオリジナル取引識別子で 1 日 30 回まで数えます。これらのカウンタは、その上限を適用するためだけに使います。販売はしません。</p>
-      <p>アプリを削除すると、識別子は端末から消えます。すでにサーバーへ保存されたフラグとカウンタは残り得ます。アカウントがないため、削除できるサーバー上のプロフィールはありません。カウンタについて依頼がある場合は、内容を添えて <a href="mailto:shangshouxin@gmail.com">shangshouxin@gmail.com</a> へメールしてください。</p>
+      <p>識別子は iOS のキーチェーンに保存されます。アプリを削除すると、第 2 節の記録は端末から消えます。このキーチェーン項目が消えることは保証されず、アプリ削除後も iOS がキーチェーン項目を残すことがあります。項目が残ったまま再インストールすると、同じ識別子が送られます。設定の「この iPhone のデータを削除」は、プラン、食事、断食、体重を消します。このキーチェーン項目は消しません。すでにサーバーへ保存されたフラグとカウンタは、いずれの場合も残り得ます。アカウントがないため、削除できるサーバー上のプロフィールはありません。カウンタについて依頼がある場合は、内容を添えて <a href="mailto:shangshouxin@gmail.com">shangshouxin@gmail.com</a> へメールしてください。</p>
 
       <h2>5. 購入</h2>
       <p>Fasting Ratio Pro は、Apple が StoreKit と App Store を通じて販売する自動更新サブスクリプションです。Pro を確認するため、アプリは写真のリクエストとともに Apple の署名付き取引を当社サーバーへ送ることがあります。見積もりを許可し、1 日の上限を適用するために使います。購入情報は販売しません。サブスクリプションの取扱いは<a href="terms.html#ja">利用条件</a>に記載しています。</p>
