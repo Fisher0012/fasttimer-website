@@ -4,24 +4,51 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6771770188">
-  <title>Fasting Ratio — Photo calorie estimates and an intermittent fasting timer</title>
-  <meta name="description" content="Estimate calories from a meal photo with DeepSeek, and time an intermittent fast. Estimates only, not medical advice. Pro is an App Store subscription.">
+  <title>Fasting Ratio — 16:8 Fasting Schedule Calculator &amp; Photo Calorie App</title>
+  <meta name="description" content="Free 16:8, 18:6, 20:4, and OMAD intermittent fasting window calculator, plus an iPhone fasting timer and meal photo calorie estimator.">
+  <meta name="keywords" content="intermittent fasting calculator,16:8 fasting schedule,eating window calculator,fasting timer app,meal photo calorie estimator,OMAD calculator">
   <link rel="canonical" href="https://fisher0012.github.io/fasttimer-website/">
+  <meta property="og:title" content="Fasting Ratio — Fasting Window Calculator &amp; Photo Calorie iOS App">
+  <meta property="og:description" content="Calculate your exact 16:8, 18:6, or 20:4 eating and fasting windows instantly, then track fasts and estimate meal calories on iPhone.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fisher0012.github.io/fasttimer-website/">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"MobileApplication","name":"Fasting Ratio","operatingSystem":"iOS","applicationCategory":"HealthApplication","description":"Photo calorie estimates and an intermittent fasting timer. Estimates are not medical advice. Pro is an auto-renewable App Store subscription.","url":"https://apps.apple.com/app/id6771770188"}
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Fasting Ratio","operatingSystem":"iOS","applicationCategory":"HealthApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Photo calorie estimates and an intermittent fasting timer. Estimates are not medical advice. Pro is an auto-renewable App Store subscription.","url":"https://apps.apple.com/app/id6771770188"}
   </script>
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    :root{--green:#33BF73;--green-light:#E8F8EF;--green-dark:#1A7A42;--bg:#0F0F1A;--card:#1A1A2E;--text:#FFFFFF;--muted:#888;--border:#2A2A3E}
+    :root{--green:#33BF73;--green-light:#E8F8EF;--green-dark:#1A7A42;--bg:#0F0F1A;--card:#1A1A2E;--text:#FFFFFF;--muted:#9CA3AF;--border:#2A2A3E}
     body{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
-    .container{max-width:720px;margin:0 auto;padding:48px 24px 80px}
+    .container{max-width:740px;margin:0 auto;padding:48px 24px 80px}
     .hero-label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
     h1{font-size:34px;font-weight:700;margin-bottom:10px;letter-spacing:-.5px}
-    .tagline{font-size:18px;color:var(--muted);margin-bottom:32px}
-    .badge{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#000;padding:14px 28px;border-radius:14px;text-decoration:none;font-size:16px;font-weight:600;margin-bottom:48px;transition:background .15s}
+    .tagline{font-size:18px;color:var(--muted);margin-bottom:28px}
+    .badge{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#000;padding:14px 26px;border-radius:14px;text-decoration:none;font-size:16px;font-weight:600;margin-bottom:32px;transition:background .15s}
     .badge:hover{background:#28A660}
-    .badge .price{font-size:13px;font-weight:400;opacity:.75;border-left:1px solid rgba(0,0,0,.3);padding-left:10px;margin-left:2px}
-    h2{font-size:22px;font-weight:700;margin:44px 0 18px}
+    .badge .price{font-size:13px;font-weight:500;opacity:.8;border-left:1px solid rgba(0,0,0,.25);padding-left:10px}
+    h2{font-size:22px;font-weight:700;margin:40px 0 16px}
+    .calc-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px;margin-bottom:36px}
+    .calc-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+    .calc-head h2{margin:0;font-size:20px}
+    .calc-sub{font-size:13px;color:var(--muted)}
+    .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+    .chip{border:1px solid var(--border);background:#141425;color:var(--text);border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600;cursor:pointer;transition:all .12s}
+    .chip small{display:block;font-size:11px;font-weight:400;color:var(--muted)}
+    .chip.active{background:var(--green);color:#000;border-color:var(--green)}
+    .chip.active small{color:rgba(0,0,0,.75)}
+    .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}
+    @media(max-width:560px){.controls{grid-template-columns:1fr}}
+    .field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+    .field input,.field select{width:100%;background:#141425;border:1px solid var(--border);color:#fff;border-radius:10px;padding:10px 12px;font-size:15px;font-weight:600;outline:none}
+    .results{background:#12241D;border:1px solid #26593F;border-radius:14px;padding:18px}
+    .res-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+    @media(max-width:560px){.res-grid{grid-template-columns:1fr}}
+    .metric{background:rgba(15,15,26,.6);border:1px solid #244735;border-radius:10px;padding:12px 14px}
+    .metric .k{font-size:12px;color:#A7F3D0}
+    .metric .v{font-size:19px;font-weight:700;color:#fff;margin-top:2px;font-variant-numeric:tabular-nums}
+    .milestones{font-size:13px;color:#D1FAE5;border-top:1px solid rgba(51,191,115,.25);padding-top:10px;display:flex;flex-wrap:wrap;gap:12px}
+    .calc-cta{margin-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:#E5E7EB}
+    .calc-cta a{background:var(--green);color:#000;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:9px}
     .features{list-style:none}
     .features li{background:var(--card);border-radius:14px;padding:20px 24px;margin-bottom:12px;border:1px solid var(--border)}
     .features li strong{display:block;font-size:16px;margin-bottom:4px}
@@ -30,7 +57,7 @@
     .tag{display:inline-block;background:var(--green-light);color:var(--green-dark);font-size:13px;font-weight:500;padding:4px 12px;border-radius:20px}
     .highlight{background:var(--card);border-radius:14px;padding:22px 26px;margin:36px 0;border:1px solid var(--green)}
     .highlight p{font-size:15px;color:#CCC}
-    .lang{font-size:14px;margin-bottom:28px}
+    .lang{font-size:14px;margin-bottom:24px}
     .lang a{color:var(--green);text-decoration:none;font-weight:500}
     .links{margin-top:44px;display:flex;gap:24px}
     .links a{font-size:14px;color:var(--green);text-decoration:none;font-weight:500}
@@ -40,11 +67,66 @@
 </head>
 <body>
   <div class="container">
-    <p class="hero-label">Photo calories and fasting</p>
+    <p class="hero-label">Fasting Window Calculator &amp; Photo Calories</p>
     <h1>Fasting Ratio</h1>
-    <p class="tagline">Estimate a meal from a photo, then keep the fast on the same phone.</p>
+    <p class="tagline">Plan your 16:8 eating window in seconds, estimate a meal from a photo, and keep the fast on your iPhone.</p>
     <p class="lang"><a href="#ja">日本語</a></p>
-    <a class="badge" href="https://apps.apple.com/app/id6771770188">View on the App Store</a>
+    <a class="badge" href="https://apps.apple.com/app/id6771770188">
+      View on the App Store
+      <span class="price">Free Timer · 1 Free Photo Scan</span>
+    </a>
+
+    <section class="calc-card" aria-label="Intermittent Fasting Window Calculator">
+      <div class="calc-head">
+        <h2>Intermittent Fasting Window Calculator</h2>
+        <span class="calc-sub">Instant browser tool · No signup</span>
+      </div>
+
+      <div class="chip-row" role="group" aria-label="Fasting ratio presets">
+        <button type="button" class="chip" data-fast="14" data-eat="10">14:10<small>Beginner</small></button>
+        <button type="button" class="chip active" data-fast="16" data-eat="8">16:8<small>Popular</small></button>
+        <button type="button" class="chip" data-fast="18" data-eat="6">18:6<small>Moderate</small></button>
+        <button type="button" class="chip" data-fast="20" data-eat="4">20:4<small>Warrior</small></button>
+        <button type="button" class="chip" data-fast="23" data-eat="1">23:1<small>OMAD</small></button>
+      </div>
+
+      <div class="controls">
+        <div class="field">
+          <label for="anchorMode">Schedule around</label>
+          <select id="anchorMode">
+            <option value="first">First meal time</option>
+            <option value="last">Last meal time</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="anchorTime" id="anchorTimeLabel">First meal starts at</label>
+          <input id="anchorTime" type="time" value="12:00">
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="res-grid">
+          <div class="metric">
+            <div class="k">Eating Window (<span id="eatHoursOut">8h</span>)</div>
+            <div class="v" id="eatWindowOut">12:00 PM – 8:00 PM</div>
+          </div>
+          <div class="metric">
+            <div class="k">Fasting Window (<span id="fastHoursOut">16h</span>)</div>
+            <div class="v" id="fastWindowOut">8:00 PM – 12:00 PM</div>
+          </div>
+        </div>
+        <div class="milestones" id="milestonesOut">
+          <span>Blood sugar settles: ~12:00 AM</span>
+          <span>Fat-burning shift: ~8:00 AM</span>
+          <span>Goal reached: 12:00 PM</span>
+        </div>
+        <div class="calc-cta">
+          <span>Want live countdown rings &amp; 3-second meal photo calories?</span>
+          <a href="https://apps.apple.com/app/id6771770188">Open Fasting Ratio →</a>
+        </div>
+      </div>
+    </section>
+
     <h2>Features</h2>
     <ul class="features">
       <li><strong>Photo calorie estimate</strong><span>A meal photo is sent to our server and then to DeepSeek to estimate calories and nutrients. You can correct the grams before saving. The numbers are estimates, not medical advice.</span></li>
@@ -70,7 +152,7 @@
 
     <div id="ja" lang="ja">
       <h2>日本語</h2>
-      <p class="tagline">写真から食事を見積もり、同じ iPhone で断食を続けます。</p>
+      <p class="tagline">16:8 断食ウィンドウをすぐ計算。写真から食事を見積もり、同じ iPhone で断食を続けます。</p>
       <div class="highlight">
         <p><strong>バージョン 2.0 の写真によるカロリー見積もりは、写真を iPhone の外へ送ります。</strong>ネットワーク接続が必要で、DeepSeek が処理します。当社と DeepSeek との間に別途の書面による合意はありません。安全な暗号化技術による処理と非識別化のうえで、DeepSeek はそれらの API の入力と出力を、モデル、アルゴリズム、セキュリティシステムおよび関連技術の開発、訓練、評価、改善に利用する場合があります。保存した断食と食事は iPhone 上に残ります。アカウントはありません。アプリは提供中の各地域で配信されており、有料の Fasting Ratio Pro 自動更新サブスクリプションは米国・英国・日本の App Store で販売されています（初回 1 回分の写真見積もりは無料で利用可能）。価格はアプリに表示されます。</p>
       </div>
@@ -78,5 +160,67 @@
     </div>
     <footer>Fasting Ratio &copy; 2026 Donnie Shang</footer>
   </div>
+
+  <script>
+    (function () {
+      var fastHours = 16;
+      var eatHours = 8;
+      var chips = document.querySelectorAll('.chip');
+      var anchorMode = document.getElementById('anchorMode');
+      var anchorTime = document.getElementById('anchorTime');
+      var anchorTimeLabel = document.getElementById('anchorTimeLabel');
+      var eatHoursOut = document.getElementById('eatHoursOut');
+      var fastHoursOut = document.getElementById('fastHoursOut');
+      var eatWindowOut = document.getElementById('eatWindowOut');
+      var fastWindowOut = document.getElementById('fastWindowOut');
+      var milestonesOut = document.getElementById('milestonesOut');
+
+      function fmtMinutes(totalMins) {
+        var m = ((totalMins % 1440) + 1440) % 1440;
+        var h24 = Math.floor(m / 60);
+        var min = m % 60;
+        var suffix = h24 >= 12 ? 'PM' : 'AM';
+        var h12 = h24 % 12;
+        if (h12 === 0) h12 = 12;
+        return h12 + ':' + (min < 10 ? '0' : '') + min + ' ' + suffix;
+      }
+
+      function recalc() {
+        var parts = (anchorTime.value || '12:00').split(':');
+        var mins = parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
+        if (isNaN(mins)) mins = 720;
+
+        var eatStart = anchorMode.value === 'first' ? mins : mins - eatHours * 60;
+        var eatEnd = eatStart + eatHours * 60;
+        var fastStart = eatEnd;
+        var fastEnd = fastStart + fastHours * 60;
+
+        anchorTimeLabel.textContent = anchorMode.value === 'first' ? 'First meal starts at' : 'Last meal ends at';
+        eatHoursOut.textContent = eatHours + 'h';
+        fastHoursOut.textContent = fastHours + 'h';
+        eatWindowOut.textContent = fmtMinutes(eatStart) + ' – ' + fmtMinutes(eatEnd);
+        fastWindowOut.textContent = fmtMinutes(fastStart) + ' – ' + fmtMinutes(fastEnd);
+
+        var html = '<span>Blood sugar settles: ~' + fmtMinutes(fastStart + 4 * 60) + '</span>' +
+          '<span>Fat-burning shift: ~' + fmtMinutes(fastStart + 12 * 60) + '</span>' +
+          '<span>Goal reached: ' + fmtMinutes(fastEnd) + '</span>';
+        milestonesOut.innerHTML = html;
+      }
+
+      chips.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          chips.forEach(function (c) { c.classList.remove('active'); });
+          btn.classList.add('active');
+          fastHours = parseInt(btn.getAttribute('data-fast'), 10);
+          eatHours = parseInt(btn.getAttribute('data-eat'), 10);
+          recalc();
+        });
+      });
+
+      anchorMode.addEventListener('change', recalc);
+      anchorTime.addEventListener('input', recalc);
+      recalc();
+    })();
+  </script>
 </body>
 </html>
