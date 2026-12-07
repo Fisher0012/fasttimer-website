@@ -69,35 +69,39 @@
 </head>
 <body>
   <div class="container">
-    <p class="hero-label">Fasting Window Calculator &amp; Photo Calories</p>
+    <p class="hero-label" data-i18n="heroLabel">Fasting Window Calculator &amp; Photo Calories</p>
     <h1>Fasting Ratio</h1>
-    <p class="tagline">Plan your 16:8 eating window in seconds, estimate a meal from a photo, and keep the fast on your iPhone.</p>
-    <p class="lang"><a href="#ja">日本語</a></p>
-    <a class="badge" href="https://apps.apple.com/app/id6771770188">
-      View on the App Store
-      <span class="price">Free Timer · 1 Free Photo Scan</span>
+    <p class="tagline" data-i18n="tagline">Plan your 16:8 eating window in seconds, estimate a meal from a photo, and keep the fast on your iPhone.</p>
+    <p class="lang">
+      <button type="button" id="langEnBtn" class="chip active" style="padding:5px 12px;border-radius:999px;margin-right:8px;" data-lang="en">English</button>
+      <button type="button" id="langJaBtn" class="chip" style="padding:5px 12px;border-radius:999px;margin-right:10px;" data-lang="ja">日本語</button>
+      <a href="#ja">日本語ガイド ↓</a>
+    </p>
+    <a class="badge" id="mainStoreBadge" href="https://apps.apple.com/app/id6771770188">
+      <span data-i18n="storeCta">View on the App Store</span>
+      <span class="price" data-i18n="storePrice">Free Timer · 1 Free Photo Scan</span>
     </a>
 
     <section class="calc-card" aria-label="Intermittent Fasting Window Calculator">
       <div class="calc-head">
-        <h2>Intermittent Fasting Window Calculator</h2>
-        <span class="calc-sub">Instant browser tool · No signup</span>
+        <h2 data-i18n="calcTitle">Intermittent Fasting Window Calculator</h2>
+        <span class="calc-sub" data-i18n="calcSub">Instant browser tool · No signup</span>
       </div>
 
       <div class="chip-row" role="group" aria-label="Fasting ratio presets">
-        <button type="button" class="chip" data-fast="14" data-eat="10">14:10<small>Beginner</small></button>
-        <button type="button" class="chip active" data-fast="16" data-eat="8">16:8<small>Popular</small></button>
-        <button type="button" class="chip" data-fast="18" data-eat="6">18:6<small>Moderate</small></button>
-        <button type="button" class="chip" data-fast="20" data-eat="4">20:4<small>Warrior</small></button>
+        <button type="button" class="chip" data-fast="14" data-eat="10">14:10<small data-i18n="p14">Beginner</small></button>
+        <button type="button" class="chip active" data-fast="16" data-eat="8">16:8<small data-i18n="p16">Popular</small></button>
+        <button type="button" class="chip" data-fast="18" data-eat="6">18:6<small data-i18n="p18">Moderate</small></button>
+        <button type="button" class="chip" data-fast="20" data-eat="4">20:4<small data-i18n="p20">Warrior</small></button>
         <button type="button" class="chip" data-fast="23" data-eat="1">23:1<small>OMAD</small></button>
       </div>
 
       <div class="controls">
         <div class="field">
-          <label for="anchorMode">Schedule around</label>
+          <label for="anchorMode" data-i18n="anchorModeLabel">Schedule around</label>
           <select id="anchorMode">
-            <option value="first">First meal time</option>
-            <option value="last">Last meal time</option>
+            <option value="first" data-i18n="optFirst">First meal time</option>
+            <option value="last" data-i18n="optLast">Last meal time</option>
           </select>
         </div>
         <div class="field">
@@ -109,11 +113,11 @@
       <div class="results">
         <div class="res-grid">
           <div class="metric">
-            <div class="k">Eating Window (<span id="eatHoursOut">8h</span>)</div>
+            <div class="k"><span data-i18n="eatWinLabel">Eating Window</span> (<span id="eatHoursOut">8h</span>)</div>
             <div class="v" id="eatWindowOut">12:00 PM – 8:00 PM</div>
           </div>
           <div class="metric">
-            <div class="k">Fasting Window (<span id="fastHoursOut">16h</span>)</div>
+            <div class="k"><span data-i18n="fastWinLabel">Fasting Window</span> (<span id="fastHoursOut">16h</span>)</div>
             <div class="v" id="fastWindowOut">8:00 PM – 12:00 PM</div>
           </div>
         </div>
@@ -123,8 +127,8 @@
           <span>Goal reached: 12:00 PM</span>
         </div>
         <div class="calc-cta">
-          <span>Want live countdown rings &amp; 3-second meal photo calories?</span>
-          <a href="https://apps.apple.com/app/id6771770188">Open Fasting Ratio →</a>
+          <span data-i18n="calcCtaText">Want live countdown rings &amp; 3-second meal photo calories?</span>
+          <a id="calcCtaLink" href="https://apps.apple.com/app/id6771770188" data-i18n="calcCtaBtn">Open Fasting Ratio →</a>
         </div>
       </div>
     </section>
@@ -193,6 +197,48 @@
         return h12 + ':' + (min < 10 ? '0' : '') + min + ' ' + suffix;
       }
 
+      var currentLang = 'en';
+      var i18n = {
+        en: {
+          heroLabel: 'Fasting Window Calculator & Photo Calories',
+          tagline: 'Plan your 16:8 eating window in seconds, estimate a meal from a photo, and keep the fast on your iPhone.',
+          storeCta: 'View on the App Store',
+          storePrice: 'Free Timer · 1 Free Photo Scan',
+          calcTitle: 'Intermittent Fasting Window Calculator',
+          calcSub: 'Instant browser tool · No signup',
+          p14: 'Beginner',
+          p16: 'Popular',
+          p18: 'Moderate',
+          p20: 'Warrior',
+          anchorModeLabel: 'Schedule around',
+          optFirst: 'First meal time',
+          optLast: 'Last meal time',
+          eatWinLabel: 'Eating Window',
+          fastWinLabel: 'Fasting Window',
+          calcCtaText: 'Want live countdown rings & 3-second meal photo calories?',
+          calcCtaBtn: 'Open Fasting Ratio →'
+        },
+        ja: {
+          heroLabel: '16時間断食スケジュール計算機 & 写真カロリー',
+          tagline: '16:8 や 18:6 の食事・断食ウィンドウをブラウザで即計算。写真1枚でカロリー估算し、iPhone で断食を継続できます。',
+          storeCta: 'App Store で入手',
+          storePrice: 'タイマー無料 · 写真見積もり初回1回無料',
+          calcTitle: '16時間断食・食事ウィンドウ計算機',
+          calcSub: '登録不要・ブラウザで即計算',
+          p14: '初心者',
+          p16: '人気',
+          p18: '中級',
+          p20: '上級',
+          anchorModeLabel: '基準にする時間',
+          optFirst: '最初の食事開始',
+          optLast: '最後の食事終了',
+          eatWinLabel: '食事可能時間',
+          fastWinLabel: '断食時間',
+          calcCtaText: 'リアルタイムの円形タイマーと3秒写真カロリー計算はアプリで。',
+          calcCtaBtn: 'Fasting Ratio を開く →'
+        }
+      };
+
       function recalc() {
         var parts = (anchorTime.value || '12:00').split(':');
         var mins = parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
@@ -203,21 +249,55 @@
         var fastStart = eatEnd;
         var fastEnd = fastStart + fastHours * 60;
 
-        anchorTimeLabel.textContent = anchorMode.value === 'first' ? 'First meal starts at' : 'Last meal ends at';
-        eatHoursOut.textContent = eatHours + 'h';
-        fastHoursOut.textContent = fastHours + 'h';
+        if (currentLang === 'ja') {
+          anchorTimeLabel.textContent = anchorMode.value === 'first' ? '最初の食事の開始時刻' : '最後の食事の終了時刻';
+        } else {
+          anchorTimeLabel.textContent = anchorMode.value === 'first' ? 'First meal starts at' : 'Last meal ends at';
+        }
+        eatHoursOut.textContent = eatHours + (currentLang === 'ja' ? '時間' : 'h');
+        fastHoursOut.textContent = fastHours + (currentLang === 'ja' ? '時間' : 'h');
         eatWindowOut.textContent = fmtMinutes(eatStart) + ' – ' + fmtMinutes(eatEnd);
         fastWindowOut.textContent = fmtMinutes(fastStart) + ' – ' + fmtMinutes(fastEnd);
 
-        var html = '<span>Blood sugar settles: ~' + fmtMinutes(fastStart + 4 * 60) + '</span>' +
-          '<span>Fat-burning shift: ~' + fmtMinutes(fastStart + 12 * 60) + '</span>' +
-          '<span>Goal reached: ' + fmtMinutes(fastEnd) + '</span>';
+        var html = currentLang === 'ja'
+          ? '<span>血糖値安定の目安: ~' + fmtMinutes(fastStart + 4 * 60) + '</span>' +
+            '<span>脂肪燃焼シフト: ~' + fmtMinutes(fastStart + 12 * 60) + '</span>' +
+            '<span>目標達成: ' + fmtMinutes(fastEnd) + '</span>'
+          : '<span>Blood sugar settles: ~' + fmtMinutes(fastStart + 4 * 60) + '</span>' +
+            '<span>Fat-burning shift: ~' + fmtMinutes(fastStart + 12 * 60) + '</span>' +
+            '<span>Goal reached: ' + fmtMinutes(fastEnd) + '</span>';
         milestonesOut.innerHTML = html;
       }
 
+      function applyLang(lang) {
+        currentLang = lang === 'ja' ? 'ja' : 'en';
+        document.documentElement.lang = currentLang;
+        var dict = i18n[currentLang];
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[key]) el.textContent = dict[key];
+        });
+        var storeUrl = currentLang === 'ja'
+          ? 'https://apps.apple.com/jp/app/id6771770188'
+          : 'https://apps.apple.com/app/id6771770188';
+        var mainBadge = document.getElementById('mainStoreBadge');
+        var ctaLink = document.getElementById('calcCtaLink');
+        if (mainBadge) mainBadge.href = storeUrl;
+        if (ctaLink) ctaLink.href = storeUrl;
+        document.getElementById('langEnBtn').classList.toggle('active', currentLang === 'en');
+        document.getElementById('langJaBtn').classList.toggle('active', currentLang === 'ja');
+        recalc();
+      }
+
+      document.getElementById('langEnBtn').addEventListener('click', function () { applyLang('en'); });
+      document.getElementById('langJaBtn').addEventListener('click', function () { applyLang('ja'); });
+
       chips.forEach(function (btn) {
+        if (!btn.hasAttribute('data-fast')) return;
         btn.addEventListener('click', function () {
-          chips.forEach(function (c) { c.classList.remove('active'); });
+          chips.forEach(function (c) {
+            if (c.hasAttribute('data-fast')) c.classList.remove('active');
+          });
           btn.classList.add('active');
           fastHours = parseInt(btn.getAttribute('data-fast'), 10);
           eatHours = parseInt(btn.getAttribute('data-eat'), 10);
@@ -227,7 +307,11 @@
 
       anchorMode.addEventListener('change', recalc);
       anchorTime.addEventListener('input', recalc);
-      recalc();
+      if ((navigator.language || '').toLowerCase().indexOf('ja') === 0 || window.location.hash === '#ja') {
+        applyLang('ja');
+      } else {
+        recalc();
+      }
     })();
   </script>
 </body>
